@@ -1,0 +1,510 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Holiday Diary</title>
+<meta name="theme-color" content="#2b3a55">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Holiday Diary">
+<link rel="icon" type="image/png" href="data:image/png;base64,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">
+<link rel="apple-touch-icon" href="data:image/png;base64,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">
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<style>
+:root{--ink:#2b3a55;--muted:#7a8499;--bg:#faf4ea;--card:#fff;--line:#ece4d6;--F:#e86a5a;--Fs:#fde9e5;--S:#2a9d8f;--Ss:#e0f3f0;--warn:#c0392b;--warns:#fdecea;--sun:#f5a623;--ok:#3a9a5b}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html,body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.35 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,system-ui,sans-serif}
+button,input,select{font:inherit;color:inherit}
+header{position:fixed;top:0;left:0;right:0;z-index:10;background:var(--ink);color:#fff;padding:calc(env(safe-area-inset-top) + 12px) 16px 0}
+header h1{margin:0 0 10px;font-size:20px;font-weight:700;letter-spacing:.2px;display:flex;align-items:center;gap:8px}
+header h1 .sun{width:14px;height:14px;border-radius:50%;background:var(--sun);display:inline-block}
+header .sync{margin-left:auto;font-size:12px;font-weight:500;opacity:.8}
+nav{display:flex;gap:4px}
+nav button{flex:1;border:0;background:transparent;color:#cfd6e4;padding:10px 0 12px;font-weight:600;border-bottom:3px solid transparent}
+nav button.on{color:#fff;border-bottom-color:var(--sun)}
+main{padding:16px 12px 100px;max-width:760px;margin:0 auto}
+.chips{display:flex;gap:6px;overflow-x:auto;padding:2px 0 12px;scrollbar-width:none}
+.chips::-webkit-scrollbar{display:none}
+.chip{flex:none;border:1px solid var(--line);background:#fff;border-radius:999px;padding:6px 12px;font-size:13px;font-weight:600;color:var(--muted)}
+.chip.on{background:var(--ink);border-color:var(--ink);color:#fff}
+.week{margin:18px 4px 8px;font-size:12px;font-weight:700;letter-spacing:.6px;text-transform:uppercase;color:var(--muted)}
+.day{background:var(--card);border-radius:16px;box-shadow:0 1px 3px rgba(43,58,85,.08);margin-bottom:12px;overflow:hidden}
+.dayhead{display:flex;align-items:center;gap:8px;padding:12px 14px 8px}
+.dayhead b{font-size:16px}
+.dayhead .lbl{font-size:12px;color:var(--muted)}
+.pill{margin-left:auto;font-size:12px;font-weight:700;padding:3px 9px;border-radius:999px}
+.pill.ok{background:#e3f4e8;color:var(--ok)}
+.pill.gap{background:var(--warns);color:var(--warn)}
+.more{border:0;background:none;color:var(--muted);font-size:20px;padding:0 4px;line-height:1}
+.cols{display:grid;grid-template-columns:1fr 1fr;gap:8px;padding:0 10px 12px}
+.colh{font-size:12px;font-weight:800;text-transform:uppercase;letter-spacing:.5px;padding:2px 4px 6px}
+.blk{display:flex;align-items:center;gap:8px;min-height:44px;width:100%;text-align:left;border:0;border-radius:10px;padding:8px 10px;margin-bottom:6px}
+.blk .t{flex:none;font-size:12px;font-weight:700;opacity:.75;min-width:38px}
+.blk .w{font-weight:600;overflow:hidden;text-overflow:ellipsis}
+.c-F .colh{color:var(--F)} .c-F .blk.fill{background:var(--Fs)}
+.c-S .colh{color:var(--S)} .c-S .blk.fill{background:var(--Ss)}
+.blk.hole{background:#fff;border:1.5px dashed var(--warn);color:var(--warn)}
+.blk.hole .w{font-weight:500}
+.empty{text-align:center;color:var(--muted);padding:40px 20px}
+.card{background:#fff;border-radius:16px;padding:14px;margin-bottom:12px;box-shadow:0 1px 3px rgba(43,58,85,.08)}
+.card h3{margin:0 0 8px;font-size:16px}
+.card h4{margin:12px 0 6px;font-size:13px;text-transform:uppercase;letter-spacing:.5px;color:var(--muted)}
+.lv{display:flex;align-items:center;gap:10px;padding:8px 0;border-top:1px solid var(--line)}
+.lv:first-of-type{border-top:0}
+.lv .d{font-weight:600;min-width:92px}
+.lv .h{color:var(--muted);font-size:13px;flex:1}
+.tick{border:1.5px solid var(--line);background:#fff;border-radius:999px;padding:4px 10px;font-size:12px;font-weight:700;color:var(--muted);white-space:nowrap}
+.tick.on{background:var(--ok);border-color:var(--ok);color:#fff}
+.note{font-size:13px;color:var(--muted)}
+.good{color:var(--ok);font-weight:600}
+.bad{color:var(--warn);font-weight:600}
+label.f{display:block;font-size:12px;font-weight:700;color:var(--muted);margin:10px 0 4px;text-transform:uppercase;letter-spacing:.4px}
+input[type=text],input[type=email],input[type=password],input[type=date],select{width:100%;padding:11px 12px;border:1.5px solid var(--line);border-radius:10px;background:#fff}
+.row{display:flex;gap:8px;align-items:center}
+.row>*{flex:1}
+.btn{border:0;border-radius:12px;padding:12px 16px;font-weight:700;background:var(--ink);color:#fff}
+.btn.sec{background:#efe8dc;color:var(--ink)}
+.btn.del{background:var(--warns);color:var(--warn)}
+.btn.small{padding:7px 12px;font-size:13px;border-radius:10px}
+.dows{display:flex;gap:6px;margin-top:6px}
+.dows button{flex:1;border:1.5px solid var(--line);background:#fff;border-radius:10px;padding:8px 0;font-weight:700;color:var(--muted)}
+.dows button.on{background:var(--ink);border-color:var(--ink);color:#fff}
+.seg{display:flex;background:#efe8dc;border-radius:12px;padding:3px;gap:3px}
+.seg button{flex:1;border:0;background:transparent;border-radius:9px;padding:9px 0;font-weight:700;color:var(--muted)}
+.seg button.on{background:#fff;color:var(--ink);box-shadow:0 1px 2px rgba(0,0,0,.08)}
+.qchips{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
+.qchips button{border:1px solid var(--line);background:#fff;border-radius:999px;padding:6px 12px;font-size:13px;font-weight:600}
+.sheetbg{position:fixed;inset:0;background:rgba(20,28,44,.45);z-index:50;display:flex;align-items:flex-end;justify-content:center}
+.sheet{background:var(--bg);width:100%;max-width:560px;border-radius:20px 20px 0 0;padding:16px 16px calc(16px + env(safe-area-inset-bottom));max-height:92vh;overflow:auto}
+.sheet h2{margin:0 0 4px;font-size:18px}
+.actions{display:flex;gap:8px;margin-top:16px}
+.actions .btn{flex:1}
+.list{margin:0;padding:0;list-style:none}
+.list li{display:flex;align-items:center;gap:8px;padding:8px 0;border-top:1px solid var(--line)}
+.list li:first-child{border-top:0}
+.list li span{flex:1}
+.x{border:0;background:none;color:var(--warn);font-size:18px;padding:0 6px}
+#login{max-width:380px;margin:40px auto}
+#err{position:fixed;left:8px;right:8px;bottom:8px;z-index:99;background:var(--warn);color:#fff;border-radius:12px;padding:10px 12px;font-size:13px;display:none;white-space:pre-wrap}
+footer{text-align:center;color:var(--muted);font-size:11px;margin-top:24px}
+</style>
+</head>
+<body>
+<header>
+  <h1><span class="sun"></span>Holiday Diary<span class="sync" id="sync"></span></h1>
+  <nav id="tabs">
+    <button data-t="plan" class="on">Plan</button>
+    <button data-t="leave">Leave</button>
+    <button data-t="settings">Settings</button>
+  </nav>
+</header>
+<main id="main"></main>
+<div id="err"></div>
+<script>
+// ---------- CONFIG: paste from Supabase > Project settings > API (the shared apps project) ----------
+const SUPABASE_URL = 'PASTE_SUPABASE_URL_HERE';
+const SUPABASE_ANON_KEY = 'PASTE_ANON_KEY_HERE';
+const BUILD = 'HD-1 · 18 Dec 2026';
+
+// ---------- error overlay (no dev console on phone) ----------
+const errBox = document.getElementById('err');
+function showErr(m){ errBox.textContent = m + '\n(tap to dismiss)'; errBox.style.display='block'; }
+errBox.onclick = () => errBox.style.display='none';
+window.onerror = (m,s,l) => showErr('Error: '+m+' (line '+l+')');
+window.addEventListener('unhandledrejection', e => showErr('Error: '+(e.reason && e.reason.message || e.reason)));
+
+// ---------- fixed data ----------
+// Essex 2026-27 holidays (weekdays only are used). Editable in Settings.
+const DEFAULT_PERIODS = [
+  {name:'Christmas', from:'2026-12-21', to:'2027-01-01'},
+  {name:'Feb half term', from:'2027-02-15', to:'2027-02-19'},
+  {name:'Easter', from:'2027-03-26', to:'2027-04-09'},
+  {name:'May half term', from:'2027-05-31', to:'2027-06-04'},
+  {name:'Summer', from:'2027-07-22', to:'2027-08-31'}
+];
+// England bank holidays (not working days, so left out of the plan)
+const BANK_HOLS = new Set(['2026-12-25','2026-12-28','2027-01-01','2027-03-26','2027-03-29','2027-05-03','2027-05-31','2027-08-30']);
+const HOURS = [9,10,11,12,13,14,15,16]; // each = the hour starting then; day runs 9–5
+const DOW = ['Sun','Mon','Tue','Wed','Thu','Fri','Sat'];
+const MON = ['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
+const DEFAULT_SETTINGS = {
+  children: {F:'F', S:'S'},
+  parents: [
+    {key:'A', label:'Mum', name:'Sophie', days:[1,2,3,4,5]},
+    {key:'B', label:'Dad', name:'E', days:[1,2,3,4,5]}
+  ],
+  periods: DEFAULT_PERIODS
+};
+
+// ---------- date helpers (all dates as 'YYYY-MM-DD', computed in UTC to dodge clock changes) ----------
+const pd = s => { const [y,m,d]=s.split('-').map(Number); return new Date(Date.UTC(y,m-1,d)); };
+const fd = d => d.toISOString().slice(0,10);
+const addD = (s,n) => { const d=pd(s); d.setUTCDate(d.getUTCDate()+n); return fd(d); };
+const dow = s => pd(s).getUTCDay();
+const monday = s => addD(s, -((dow(s)+6)%7));
+const nice = s => { const d=pd(s); return DOW[d.getUTCDay()]+' '+d.getUTCDate()+' '+MON[d.getUTCMonth()]; };
+const todayStr = () => { const n=new Date(); return n.getFullYear()+'-'+String(n.getMonth()+1).padStart(2,'0')+'-'+String(n.getDate()).padStart(2,'0'); };
+const h12 = h => h>12 ? h-12 : h;
+const rng = (s,e) => h12(s)+'–'+h12(e);
+const esc = s => String(s??'').replace(/[&<>"']/g, c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const uuid = () => crypto.randomUUID ? crypto.randomUUID() : 'xxxxxxxx-xxxx-4xxx-yxxx-xxxxxxxxxxxx'.replace(/[xy]/g,c=>{const r=Math.random()*16|0;return (c=='x'?r:(r&3|8)).toString(16)});
+
+// ---------- state, cache and offline outbox ----------
+let sb, user;
+let D = JSON.parse(localStorage.getItem('hol_cache')||'null') || {blocks:[], days:[], settings:[], leave:[]};
+let OUT = JSON.parse(localStorage.getItem('hol_outbox')||'[]');
+const KEYS = {hol_blocks:['id'], hol_days:['day'], hol_settings:['key'], hol_leave:['day','parent']};
+const TBL = {hol_blocks:'blocks', hol_days:'days', hol_settings:'settings', hol_leave:'leave'};
+let view = {tab:'plan', filter:'upcoming'};
+
+function saveLocal(){ localStorage.setItem('hol_cache', JSON.stringify(D)); localStorage.setItem('hol_outbox', JSON.stringify(OUT)); }
+function same(t,a,b){ return KEYS[t].every(k => a[k]===b[k]); }
+function applyOp(op){
+  const arr = D[TBL[op.t]];
+  const i = arr.findIndex(r => same(op.t, r, op.row));
+  if (op.k==='del'){ if(i>=0) arr.splice(i,1); }
+  else { if(i>=0) arr[i]={...arr[i],...op.row}; else arr.push({...op.row}); }
+}
+function write(t, row){ const op={k:'up', t, row}; applyOp(op); OUT.push(op); saveLocal(); }
+function remove(t, row){ const key={}; KEYS[t].forEach(k=>key[k]=row[k]); const op={k:'del', t, row:key}; applyOp(op); OUT.push(op); saveLocal(); }
+function commit(){ render(); flush(); }
+
+let flushing=false;
+async function flush(){
+  if (flushing || !sb || !user) return; flushing=true;
+  try{
+    while (OUT.length){
+      const op = OUT[0];
+      let r;
+      if (op.k==='del') r = await sb.from(op.t).delete().match(op.row);
+      else r = await sb.from(op.t).upsert({...op.row, updated_by:user.id, updated_at:new Date().toISOString()});
+      if (r.error){
+        if (/fetch|network|Failed/i.test(r.error.message)) break; // offline: keep queued
+        showErr('Could not save ('+op.t+'): '+r.error.message); break;
+      }
+      OUT.shift(); saveLocal();
+    }
+  } finally { flushing=false; setSync(); }
+}
+async function pull(){
+  if (!sb || !user) return;
+  await flush();
+  const [b,d,s,l] = await Promise.all(['hol_blocks','hol_days','hol_settings','hol_leave'].map(t=>sb.from(t).select('*')));
+  for (const r of [b,d,s,l]) if (r.error){ if(!/fetch|network|Failed/i.test(r.error.message)) showErr('Load failed: '+r.error.message); setSync(); return; }
+  D = {blocks:b.data, days:d.data, settings:s.data, leave:l.data};
+  OUT.forEach(applyOp); // re-apply anything not yet uploaded
+  saveLocal(); setSync(); render();
+}
+function setSync(){ const el=document.getElementById('sync'); el.textContent = !navigator.onLine ? 'offline' : OUT.length ? OUT.length+' to sync' : 'synced'; }
+
+// ---------- settings ----------
+function setting(k){ const r=D.settings.find(x=>x.key===k); return r ? r.value : DEFAULT_SETTINGS[k]; }
+function settingSaved(k){ return D.settings.some(x=>x.key===k); }
+
+// ---------- holiday day list ----------
+function holidayDays(){
+  const m = new Map();
+  for (const p of setting('periods')){
+    for (let d=p.from; d<=p.to; d=addD(d,1)){
+      const w=dow(d); if (w>=1 && w<=5 && !BANK_HOLS.has(d)) m.set(d, p.name);
+    }
+  }
+  for (const c of D.days){ if (c.kind==='add') m.set(c.day, c.label||'Day off'); }
+  for (const c of D.days){ if (c.kind==='remove') m.delete(c.day); }
+  return [...m.entries()].sort((a,b)=>a[0]<b[0]?-1:1).map(([day,label])=>({day,label}));
+}
+
+// ---------- per-day block logic ----------
+const blocksFor = (day,child) => D.blocks.filter(b=>b.day===day && b.child===child).sort((a,b)=>a.start_h-b.start_h);
+function segments(day, child){
+  const bl = blocksFor(day, child);
+  const covered = new Set(); bl.forEach(b=>{ for(let h=b.start_h; h<b.end_h; h++) covered.add(h); });
+  const gaps=[]; let s=null;
+  for (const h of [...HOURS, 17]){
+    const c = h===17 || covered.has(h);
+    if (!c && s===null) s=h;
+    if (c && s!==null){ gaps.push({start_h:s, end_h:h, gap:true}); s=null; }
+  }
+  return [...bl, ...gaps].sort((a,b)=>a.start_h-b.start_h);
+}
+const gapHours = (day,child) => segments(day,child).filter(x=>x.gap).reduce((n,g)=>n+g.end_h-g.start_h,0);
+
+// Put a block on [s,e) for a child, trimming/splitting whatever was there
+function placeBlock(day, child, s, e, who, keepId){
+  for (const b of blocksFor(day, child)){
+    if (b.id===keepId || b.end_h<=s || b.start_h>=e) continue;
+    if (b.start_h<s && b.end_h>e){
+      write('hol_blocks', {id:uuid(), day, child, start_h:e, end_h:b.end_h, who:b.who});
+      write('hol_blocks', {...b, end_h:s});
+    } else if (b.start_h<s) write('hol_blocks', {...b, end_h:s});
+    else if (b.end_h>e) write('hol_blocks', {...b, start_h:e});
+    else remove('hol_blocks', b);
+  }
+  write('hol_blocks', {id:keepId||uuid(), day, child, start_h:s, end_h:e, who});
+}
+
+// Which parent(s) a block refers to: matches label or name as a whole word
+function parentsIn(who){
+  const t = (who||'').toLowerCase();
+  return setting('parents').filter(p => [p.label,p.name].filter(Boolean).some(n => new RegExp('(^|[^a-z])'+n.toLowerCase().replace(/[.*+?^${}()|[\]\\]/g,'\\$&')+'([^a-z]|$)').test(t)));
+}
+
+// ---------- render ----------
+const main = document.getElementById('main');
+const hdr = document.querySelector('header');
+new ResizeObserver(()=>{ main.style.paddingTop = (hdr.offsetHeight + 12) + 'px'; }).observe(hdr);
+function render(){
+  if (!user){ renderLogin(); return; }
+  document.querySelectorAll('#tabs button').forEach(b=>b.classList.toggle('on', b.dataset.t===view.tab));
+  if (view.tab==='plan') renderPlan();
+  else if (view.tab==='leave') renderLeave();
+  else renderSettings();
+  main.insertAdjacentHTML('beforeend', `<footer>${BUILD}</footer>`);
+  setSync();
+}
+
+function filteredDays(){
+  const all = holidayDays(), t = todayStr();
+  if (view.filter==='upcoming') return all.filter(d=>d.day>=t);
+  if (view.filter==='all') return all;
+  return all.filter(d=>d.label===view.filter);
+}
+function filterChips(){
+  const labels = [...new Set(holidayDays().map(d=>d.label))];
+  return `<div class="chips">${['upcoming',...labels,'all'].map(f=>`<button class="chip ${view.filter===f?'on':''}" data-filter="${esc(f)}">${esc(f==='upcoming'?'Upcoming':f==='all'?'All':f)}</button>`).join('')}</div>`;
+}
+
+function renderPlan(){
+  const kids = setting('children');
+  const days = filteredDays();
+  let h = filterChips(), wk='';
+  if (!days.length) h += `<div class="empty">No holiday days here.<br>Add INSET days in Settings.</div>`;
+  for (const {day,label} of days){
+    const m = monday(day);
+    if (m!==wk){ wk=m; h += `<div class="week">Week of ${nice(m)}</div>`; }
+    const gaps = gapHours(day,'F') + gapHours(day,'S');
+    h += `<div class="day"><div class="dayhead"><div><b>${nice(day)}</b><div class="lbl">${esc(label)}</div></div>
+      <span class="pill ${gaps?'gap':'ok'}">${gaps? gaps+'h to cover' : 'All covered'}</span>
+      <button class="more" data-daymenu="${day}">⋯</button></div><div class="cols">`;
+    for (const c of ['F','S']){
+      h += `<div class="c-${c}"><div class="colh">${esc(kids[c])}</div>`;
+      for (const s of segments(day,c)){
+        h += s.gap
+          ? `<button class="blk hole" data-add="${day}|${c}|${s.start_h}|${s.end_h}"><span class="t">${rng(s.start_h,s.end_h)}</span><span class="w">Add cover</span></button>`
+          : `<button class="blk fill" data-edit="${s.id}"><span class="t">${rng(s.start_h,s.end_h)}</span><span class="w">${esc(s.who)}</span></button>`;
+      }
+      h += `</div>`;
+    }
+    h += `</div></div>`;
+  }
+  main.innerHTML = h;
+}
+
+function renderLeave(){
+  const parents = setting('parents');
+  const days = filteredDays();
+  let h = filterChips();
+  if (!settingSaved('parents')) h += `<div class="card note">Set each parent's normal working days in <b>Settings</b> so this tab is accurate. It's currently assuming you both work Mon–Fri.</div>`;
+  const weeks = new Map();
+  days.forEach(d => { const m=monday(d.day); if(!weeks.has(m)) weeks.set(m,[]); weeks.get(m).push(d.day); });
+  if (!weeks.size) h += `<div class="empty">No holiday weeks here.</div>`;
+  for (const [m, wdays] of weeks){
+    h += `<div class="card"><h3>Week of ${nice(m)}</h3>`;
+    const gapDays = wdays.filter(d=>gapHours(d,'F')+gapHours(d,'S')>0);
+    if (gapDays.length) h += `<div class="bad">Still to cover: ${gapDays.map(nice).join(', ')}</div>`;
+    for (const p of parents){
+      const need=[];
+      for (const d of wdays){
+        if (!p.days.includes(dow(d))) continue;
+        const hrs = new Set();
+        for (const c of ['F','S']) for (const b of blocksFor(d,c)) if (parentsIn(b.who).some(x=>x.key===p.key)) for(let x=b.start_h;x<b.end_h;x++) hrs.add(x);
+        if (hrs.size){
+          const hs=[...hrs].sort((a,b)=>a-b), parts=[]; let s=hs[0], prev=hs[0];
+          for (const x of hs.slice(1).concat(99)){ if (x!==prev+1){ parts.push(rng(s,prev+1)); s=x; } prev=x; }
+          need.push({d, txt: hrs.size===8 ? 'All day' : parts.join(', ')+' ('+hrs.size+'h)'});
+        }
+      }
+      // weekdays this week that p doesn't normally work and isn't already a bank holiday = swap candidates
+      const free = [0,1,2,3,4].map(i=>addD(m,i)).filter(d=>!p.days.includes(dow(d)) && !BANK_HOLS.has(d));
+      h += `<h4>${esc(p.label)}${p.name&&p.name!==p.label?' ('+esc(p.name)+')':''}</h4>`;
+      if (!need.length) h += `<div class="good">No leave needed</div>`;
+      for (const n of need){
+        const mark = D.leave.find(x=>x.day===n.d && x.parent===p.key);
+        h += `<div class="lv"><span class="d">${nice(n.d)}</span><span class="h">${n.txt}</span><button class="tick ${mark&&mark.booked?'on':''}" data-leave="${n.d}|${p.key}">${mark&&mark.booked?'Sorted ✓':'Sorted?'}</button></div>`;
+      }
+      if (need.length && free.length) h += `<div class="note">Non-working days this week you could swap with: ${free.map(nice).join(', ')}</div>`;
+    }
+    h += `</div>`;
+  }
+  main.innerHTML = h;
+}
+
+function renderSettings(){
+  const kids = setting('children'), parents = setting('parents'), periods = setting('periods');
+  const custom = [...D.days].sort((a,b)=>a.day<b.day?-1:1);
+  let h = `<div class="card"><h3>Children</h3><div class="row">
+      <div><label class="f">First child</label><input type="text" id="kF" value="${esc(kids.F)}"></div>
+      <div><label class="f">Second child</label><input type="text" id="kS" value="${esc(kids.S)}"></div></div>
+      <div class="actions"><button class="btn small" id="saveKids">Save names</button></div></div>`;
+  h += `<div class="card"><h3>Parents and working days</h3><p class="note">Used to work out leave. A block counts as a parent's if it contains their label or name, e.g. "Mum" or "Mum + Dad".</p>`;
+  parents.forEach((p,i)=>{
+    h += `<div class="row"><div><label class="f">Label</label><input type="text" id="pl${i}" value="${esc(p.label)}"></div><div><label class="f">Name</label><input type="text" id="pn${i}" value="${esc(p.name)}"></div></div>
+      <label class="f">Normally works</label><div class="dows" id="pd${i}">${[1,2,3,4,5].map(d=>`<button data-dow="${d}" class="${p.days.includes(d)?'on':''}">${DOW[d]}</button>`).join('')}</div>`;
+  });
+  h += `<div class="actions"><button class="btn small" id="saveParents">Save parents</button></div></div>`;
+  h += `<div class="card"><h3>INSET and other changes</h3><p class="note">Add INSET or other days the children are off. Or remove a day that looks like a holiday but isn't needed.</p>
+      <ul class="list">${custom.map(c=>`<li><span><b>${nice(c.day)}</b> · ${c.kind==='add'?'off: '+esc(c.label||'Day off'):'not needed'}</span><button class="x" data-deldays="${c.day}">✕</button></li>`).join('') || '<li><span class="note">None yet</span></li>'}</ul>
+      <div class="row" style="margin-top:8px"><div><label class="f">Date</label><input type="date" id="cd"></div><div><label class="f">Type</label><select id="ck"><option value="add">Day off (INSET)</option><option value="remove">Not needed</option></select></div></div>
+      <label class="f">Note (optional)</label><input type="text" id="cl" placeholder="e.g. INSET – F's school">
+      <div class="actions"><button class="btn small" id="addDay">Add</button></div></div>`;
+  h += `<div class="card"><h3>Holiday periods</h3><p class="note">Pre-filled with Essex 2026–27 term dates. Weekends and bank holidays are left out automatically.</p>
+      <ul class="list">${periods.map((p,i)=>`<li><span><b>${esc(p.name)}</b> · ${nice(p.from)} – ${nice(p.to)}</span><button class="x" data-delper="${i}">✕</button></li>`).join('')}</ul>
+      <label class="f">Name</label><input type="text" id="pnm" placeholder="e.g. Oct half term 2027">
+      <div class="row"><div><label class="f">From</label><input type="date" id="pfr"></div><div><label class="f">To</label><input type="date" id="pto"></div></div>
+      <div class="actions"><button class="btn small" id="addPer">Add period</button></div></div>`;
+  h += `<div class="card"><h3>Account</h3><p class="note">Signed in as ${esc(user.email)}${OUT.length?' · '+OUT.length+' changes waiting to upload':''}</p>
+      <div class="actions"><button class="btn sec small" id="resync">Sync now</button><button class="btn sec small" id="logout">Sign out</button></div></div>`;
+  main.innerHTML = h;
+}
+
+function renderLogin(){
+  document.getElementById('tabs').style.visibility='hidden';
+  main.innerHTML = `<div id="login" class="card"><h3>Sign in</h3><p class="note">Use your login for the shared apps project.</p>
+    <label class="f">Email</label><input type="email" id="em" autocomplete="username">
+    <label class="f">Password</label><input type="password" id="pw" autocomplete="current-password">
+    <div class="actions"><button class="btn" id="li">Sign in</button></div>
+    <div class="actions"><button class="btn sec" id="ml">Email me a sign-in link instead</button></div>
+    <p class="note" id="lmsg"></p></div>`;
+}
+
+// ---------- sheets ----------
+function sheet(html){ const bg=document.createElement('div'); bg.className='sheetbg'; bg.innerHTML=`<div class="sheet">${html}</div>`; bg.onclick=e=>{ if(e.target===bg) bg.remove(); }; document.body.appendChild(bg); return bg; }
+
+function recentWho(){
+  const p = setting('parents').map(x=>x.label);
+  const counts={}; D.blocks.forEach(b=>{ if(b.who) counts[b.who]=(counts[b.who]||0)+1; });
+  const rec = Object.keys(counts).sort((a,b)=>counts[b]-counts[a]).filter(w=>!p.includes(w)).slice(0,8);
+  return [...p, ...rec];
+}
+
+function openEditor(day, child, s, e, block){
+  const kids = setting('children');
+  let target = child;
+  const opt = (sel,from,to) => { let o=''; for(let h=from;h<=to;h++) o+=`<option value="${h}" ${h===sel?'selected':''}>${h12(h)}${h<12?'am':'pm'}</option>`; return o; };
+  const bg = sheet(`<h2>${nice(day)}</h2><p class="note">${block?'Edit block':'Who is looking after them?'}</p>
+    <label class="f">For</label><div class="seg" id="tg">
+      <button data-c="F">${esc(kids.F)}</button><button data-c="S">${esc(kids.S)}</button>${block?'':'<button data-c="both">Both</button>'}</div>
+    <div class="row"><div><label class="f">From</label><select id="es">${opt(s,9,16)}</select></div><div><label class="f">To</label><select id="ee">${opt(e,10,17)}</select></div></div>
+    <label class="f">Who / what</label><input type="text" id="ew" value="${esc(block?block.who:'')}" placeholder="e.g. Mum, Gymnastics club, Granny">
+    <div class="qchips">${recentWho().map(w=>`<button data-w="${esc(w)}">${esc(w)}</button>`).join('')}</div>
+    <div class="actions">${block?'<button class="btn del" id="ed">Delete</button>':''}<button class="btn" id="ok">Save</button></div>`);
+  const seg = bg.querySelector('#tg');
+  const setT = c => { target=c; seg.querySelectorAll('button').forEach(b=>b.classList.toggle('on', b.dataset.c===c)); };
+  setT(child);
+  seg.onclick = ev => { const c=ev.target.dataset.c; if(c) setT(c); };
+  bg.querySelector('.qchips').onclick = ev => { const w=ev.target.dataset.w; if(w!=null) bg.querySelector('#ew').value=w; };
+  bg.querySelector('#ok').onclick = () => {
+    const S=+bg.querySelector('#es').value, E=+bg.querySelector('#ee').value, who=bg.querySelector('#ew').value.trim();
+    if (E<=S){ alert('The end time needs to be after the start.'); return; }
+    if (!who){ alert('Add who or what.'); return; }
+    if (block && target!==block.child){ remove('hol_blocks', block); block=null; }
+    (target==='both'?['F','S']:[target]).forEach(c => placeBlock(day, c, S, E, who, block&&block.id));
+    bg.remove(); commit();
+  };
+  const del = bg.querySelector('#ed');
+  if (del) del.onclick = () => { remove('hol_blocks', block); bg.remove(); commit(); };
+}
+
+function openDayMenu(day){
+  const all = holidayDays().map(d=>d.day), i = all.indexOf(day);
+  let prev=null; for (let j=i-1;j>=0;j--){ if (D.blocks.some(b=>b.day===all[j])){ prev=all[j]; break; } }
+  const bg = sheet(`<h2>${nice(day)}</h2>
+    <div class="actions"><button class="btn sec" id="cp" ${prev?'':'disabled'}>${prev?'Copy plan from '+nice(prev):'No earlier day to copy'}</button></div>
+    <div class="actions"><button class="btn sec" id="nn">This day isn't needed</button></div>
+    <div class="actions"><button class="btn del" id="cl">Clear this day</button></div>`);
+  bg.querySelector('#cp').onclick = () => {
+    if (D.blocks.some(b=>b.day===day) && !confirm('Replace what is already planned for '+nice(day)+'?')) return;
+    D.blocks.filter(b=>b.day===day).forEach(b=>remove('hol_blocks', b));
+    D.blocks.filter(b=>b.day===prev).forEach(b=>write('hol_blocks', {id:uuid(), day, child:b.child, start_h:b.start_h, end_h:b.end_h, who:b.who}));
+    bg.remove(); commit();
+  };
+  bg.querySelector('#nn').onclick = () => { if(!confirm('Hide '+nice(day)+' from the plan? You can undo this in Settings.')) return; write('hol_days',{day, kind:'remove', label:''}); bg.remove(); commit(); };
+  bg.querySelector('#cl').onclick = () => { if(!confirm('Clear everything planned for '+nice(day)+'?')) return; D.blocks.filter(b=>b.day===day).forEach(b=>remove('hol_blocks', b)); bg.remove(); commit(); };
+}
+
+// ---------- events ----------
+document.getElementById('tabs').onclick = e => { const t=e.target.dataset.t; if(t){ view.tab=t; render(); window.scrollTo(0,0); } };
+main.addEventListener('click', async e => {
+  const t = e.target.closest('button'); if (!t) return;
+  const ds = t.dataset;
+  if (ds.filter){ view.filter=ds.filter; render(); return; }
+  if (ds.add){ const [d,c,s,en]=ds.add.split('|'); openEditor(d,c,+s,+en,null); return; }
+  if (ds.edit){ const b=D.blocks.find(x=>x.id===ds.edit); if(b) openEditor(b.day,b.child,b.start_h,b.end_h,b); return; }
+  if (ds.daymenu){ openDayMenu(ds.daymenu); return; }
+  if (ds.leave){ const [d,p]=ds.leave.split('|'); const m=D.leave.find(x=>x.day===d&&x.parent===p); write('hol_leave',{day:d,parent:p,booked:!(m&&m.booked)}); commit(); return; }
+  if (ds.dow){ t.classList.toggle('on'); return; }
+  if (ds.deldays){ const r=D.days.find(x=>x.day===ds.deldays); if(r){ remove('hol_days', r); commit(); } return; }
+  if (ds.delper){ if(!confirm('Remove this holiday period?')) return; const p=[...setting('periods')]; p.splice(+ds.delper,1); write('hol_settings',{key:'periods', value:p}); commit(); return; }
+  switch (t.id){
+    case 'saveKids': write('hol_settings',{key:'children', value:{F:document.getElementById('kF').value.trim()||'F', S:document.getElementById('kS').value.trim()||'S'}}); commit(); break;
+    case 'saveParents': {
+      const ps = setting('parents').map((p,i)=>({key:p.key, label:document.getElementById('pl'+i).value.trim()||p.label, name:document.getElementById('pn'+i).value.trim(),
+        days:[...document.querySelectorAll('#pd'+i+' button.on')].map(b=>+b.dataset.dow)}));
+      write('hol_settings',{key:'parents', value:ps}); commit(); break;
+    }
+    case 'addDay': {
+      const d=document.getElementById('cd').value; if(!d){ alert('Pick a date.'); return; }
+      write('hol_days',{day:d, kind:document.getElementById('ck').value, label:document.getElementById('cl').value.trim()}); commit(); break;
+    }
+    case 'addPer': {
+      const n=document.getElementById('pnm').value.trim(), f=document.getElementById('pfr').value, to=document.getElementById('pto').value;
+      if(!n||!f||!to||to<f){ alert('Add a name and a valid from/to date.'); return; }
+      write('hol_settings',{key:'periods', value:[...setting('periods'),{name:n,from:f,to}].sort((a,b)=>a.from<b.from?-1:1)}); commit(); break;
+    }
+    case 'resync': await pull(); break;
+    case 'logout': await sb.auth.signOut(); user=null; render(); break;
+    case 'li': {
+      const {error} = await sb.auth.signInWithPassword({email:document.getElementById('em').value.trim(), password:document.getElementById('pw').value});
+      if (error) document.getElementById('lmsg').textContent = error.message; break;
+    }
+    case 'ml': {
+      const {error} = await sb.auth.signInWithOtp({email:document.getElementById('em').value.trim(), options:{emailRedirectTo:location.origin+location.pathname, shouldCreateUser:false}});
+      document.getElementById('lmsg').textContent = error ? error.message : 'Check your email for the link.'; break;
+    }
+  }
+});
+
+// ---------- home-screen manifest (built here so it stays one file) ----------
+(function(){
+  const icon = 'data:image/png;base64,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';
+  const m = {name:"Holiday Diary", short_name:"Holiday Diary", start_url:location.href.split('#')[0].split('?')[0], display:'standalone', background_color:'#faf4ea', theme_color:'#2b3a55',
+    icons:[{src:icon, sizes:'512x512', type:'image/png', purpose:'any maskable'}]};
+  const l=document.createElement('link'); l.rel='manifest'; l.href='data:application/manifest+json,'+encodeURIComponent(JSON.stringify(m)); document.head.appendChild(l);
+})();
+
+// ---------- start ----------
+(async function start(){
+  if (!window.supabase || SUPABASE_URL.startsWith('PASTE')){ showErr(SUPABASE_URL.startsWith('PASTE') ? 'Add your Supabase URL and anon key at the top of the file.' : 'Could not load Supabase (offline?). Showing saved copy.'); }
+  if (window.supabase && !SUPABASE_URL.startsWith('PASTE')){
+    sb = supabase.createClient(SUPABASE_URL, SUPABASE_ANON_KEY);
+    const {data} = await sb.auth.getSession();
+    user = data.session && data.session.user;
+    sb.auth.onAuthStateChange((_ev, session) => {
+      const was = user; user = session && session.user;
+      if (user && !was){ document.getElementById('tabs').style.visibility='visible'; render(); pull(); }
+    });
+  }
+  // No connection to Supabase at all but we have a saved copy: show it, queue edits for later
+  if (!sb && localStorage.getItem('hol_cache')) user = {id:null, email:'(offline – saved copy)'};
+  if (user) document.getElementById('tabs').style.visibility='visible';
+  render();
+  if (user) pull();
+  window.addEventListener('online', ()=>{ setSync(); pull(); });
+  window.addEventListener('offline', setSync);
+  document.addEventListener('visibilitychange', ()=>{ if(document.visibilityState==='visible') pull(); });
+  setInterval(()=>{ if(document.visibilityState==='visible') pull(); }, 60000);
+})();
+</script>
+</body>
+</html>
